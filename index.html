@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about Earth's most threatened wildlife and how conservation efforts can help species recover." />
+  <title>Wild Futures — Endangered Animals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#">Wild <span>Futures</span></a>
+      <ul class="nav-links">
+        <li><a href="#species">Species</a></li>
+        <li><a href="#crisis">The crisis</a></li>
+        <li><a href="#action">Take action</a></li>
+      </ul>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#species">Species</a>
+      <a href="#crisis">The crisis</a>
+      <a href="#action">Take action</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">IUCN Red List · Conservation</p>
+        <h1 id="hero-title">Every species lost is a story that ends forever</h1>
+        <p class="hero-lead">
+          More than 44,000 species are threatened with extinction. Explore the animals on the edge—and what we can still do to pull them back.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#species">Meet the species</a>
+          <a class="btn btn-ghost" href="#action">How to help</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt>Species assessed</dt>
+            <dd>150,000+</dd>
+          </div>
+          <div>
+            <dt>Threatened</dt>
+            <dd>44,000+</dd>
+          </div>
+          <div>
+            <dt>Recoveries possible</dt>
+            <dd>Many</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="species" id="species" aria-labelledby="species-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="species-title">Species on the brink</h2>
+          <p>Each card highlights population trends, primary threats, and where these animals still survive in the wild.</p>
+        </header>
+        <div class="species-grid" role="list">
+          <!-- Cards populated by script for maintainability; noscript fallback below -->
+        </div>
+        <noscript>
+          <p class="noscript-note">Enable JavaScript to browse the full species gallery, or visit <a href="https://www.iucnredlist.org">IUCN Red List</a> for official assessments.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="crisis" id="crisis" aria-labelledby="crisis-title">
+      <div class="container crisis-grid">
+        <div>
+          <h2 id="crisis-title">Why populations collapse</h2>
+          <p class="crisis-intro">
+            Extinction rarely happens overnight. Habitat loss, climate change, poaching, and invasive species compound—often driven by human activity.
+          </p>
+        </div>
+        <ul class="threat-list">
+          <li>
+            <strong>Habitat destruction</strong>
+            <span>Forests, wetlands, and reefs cleared for agriculture and development fragment populations.</span>
+          </li>
+          <li>
+            <strong>Illegal wildlife trade</strong>
+            <span>Poaching and trafficking push rhinos, pangolins, and turtles toward local extinction.</span>
+          </li>
+          <li>
+            <strong>Climate disruption</strong>
+            <span>Shifting temperatures and ocean chemistry alter breeding grounds and food chains.</span>
+          </li>
+          <li>
+            <strong>Pollution &amp; conflict</strong>
+            <span>Plastic, pesticides, and war displace species and poison ecosystems they depend on.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="action" id="action" aria-labelledby="action-title">
+      <div class="container">
+        <h2 id="action-title">What you can do today</h2>
+        <div class="action-cards">
+          <article>
+            <h3>Support protected areas</h3>
+            <p>Donate to or volunteer with parks and reserves that employ rangers and restore habitat.</p>
+          </article>
+          <article>
+            <h3>Choose sustainably</h3>
+            <p>Look for certified seafood, timber, and palm oil to reduce pressure on critical habitats.</p>
+          </article>
+          <article>
+            <h3>Speak up</h3>
+            <p>Advocate for stronger wildlife laws and climate policies in your community and online.</p>
+          </article>
+          <article>
+            <h3>Learn &amp; share</h3>
+            <p>Follow reputable conservation groups and correct misinformation when you see it.</p>
+          </article>
+        </div>
+        <p class="action-footer">
+          Data informed by the <a href="https://www.iucnredlist.org" rel="noopener noreferrer">IUCN Red List</a> and partner organizations. Population figures are approximate and change as new surveys are published.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Wild Futures</p>
+      <p>Built to raise awareness—not affiliated with any single conservation NGO.</p>
+      <p class="copyright">&copy; <span id="year"></span> Wild Futures</p>
+    </div>
+  </footer>
+
+  <dialog class="species-modal" id="species-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="modal-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
